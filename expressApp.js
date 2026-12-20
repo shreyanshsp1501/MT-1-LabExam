@@ -16,7 +16,6 @@ const validateVehicle = (data) => {
   return null;
 };
 
-
 app.get('/vehicles', (req, res) => {
   res.json(vehicles);
 });
