@@ -8,7 +8,6 @@ let vehicles = [
   { id: 3, vehicleName: 'Tata Nexon', vehicleNumber: 'UP14CD9876', type: 'SUV', price: 1100000 }
 ];
 const isBlank = (value) => value === undefined || value === null || String(value).trim() === '';
-
 const isPositiveNumber = (value) => typeof value === 'number' && Number.isFinite(value) && value > 0;
 
 const validateVehicle = (data) => {
