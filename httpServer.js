@@ -23,7 +23,6 @@ const sendHtml = (res, statusCode, html) => {
 
 const handleAddVehicle = (req, res) => {
   let body = '';
-
   req.on('data', (chunk) => {
     body += chunk.toString();
   });
