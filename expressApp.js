@@ -9,7 +9,6 @@ let vehicles = [
 ];
 const isBlank = (value) => value === undefined || value === null || String(value).trim() === '';
 const isPositiveNumber = (value) => typeof value === 'number' && Number.isFinite(value) && value > 0;
-
 const validateVehicle = (data) => {
   const missing = ['vehicleName', 'vehicleNumber', 'type', 'price'].filter((f) => isBlank(data[f]));
   if (missing.length > 0) return `Missing required fields: ${missing.join(', ')}`;
