@@ -58,9 +58,7 @@ app.post('/vehicles', (req, res) => {
 app.put('/vehicles/:id', (req, res) => {
   const id = Number(req.params.id);
   const index = vehicles.findIndex((v) => v.id === id);
-
   if (index === -1) return res.status(404).json({ error: `Vehicle with id ${req.params.id} not found` });
-
   const data = req.body || {};
   const error = validateVehicle(data);
   if (error) return res.status(400).json({ error });
