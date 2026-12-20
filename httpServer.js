@@ -4,9 +4,7 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 const PORT = 3000;
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-
 const REQUIRED_FIELDS = ['id', 'vehicleName', 'vehicleNumber', 'type', 'price'];
-
 const vehicles = [
   { id: 1, vehicleName: 'Hyundai Creta', vehicleNumber: 'HR26AB1234', type: 'SUV', price: 1500000 },
   { id: 2, vehicleName: 'Honda City', vehicleNumber: 'DL3CAB4567', type: 'Sedan', price: 1200000 },
