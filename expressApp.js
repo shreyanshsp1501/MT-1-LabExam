@@ -24,7 +24,6 @@ app.get('/vehicles', (req, res) => {
 app.get('/vehicles/:id', (req, res) => {
   const id = Number(req.params.id); 
   const vehicle = vehicles.find((v) => v.id === id);
-
   if (!vehicle) return res.status(404).json({ error: `Vehicle with id ${req.params.id} not found` });
 
   res.json(vehicle);
