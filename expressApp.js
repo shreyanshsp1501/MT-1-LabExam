@@ -20,7 +20,6 @@ app.get('/vehicles', (req, res) => {
   res.json(vehicles);
 });
 
-
 app.get('/vehicles/:id', (req, res) => {
   const id = Number(req.params.id); 
   const vehicle = vehicles.find((v) => v.id === id);
