@@ -2,7 +2,6 @@ import express from 'express';
 const PORT = 4000;
 const app = express();
 app.use(express.json());
-
 let vehicles = [
   { id: 1, vehicleName: 'Hyundai Creta', vehicleNumber: 'HR26AB1234', type: 'SUV', price: 1500000 },
   { id: 2, vehicleName: 'Honda City', vehicleNumber: 'DL3CAB4567', type: 'Sedan', price: 1200000 },
